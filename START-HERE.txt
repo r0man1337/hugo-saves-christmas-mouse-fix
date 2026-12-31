@@ -1,0 +1,19 @@
+HUGO SAVES CHRISTMAS   /   MOUSE & FULLSCREEN FIX   /   1.0
+----------------------------------------------------------
+
+1. Close the game. Extract HugoMouseFix.exe into the folder that
+   contains run.exe and gfxdirx.dll. Use a writable copy of the game.
+
+2. Double-click HugoMouseFix.exe. Type 1 and press Enter.
+   Setup downloads cnc-ddraw 7.1.0.0 from GitHub if needed.
+
+3. Start run.exe directly. Skip startup.bat and DxWnd.
+
+To undo, close the game and run HugoMouseFix.exe again.
+Type 2 and press Enter. Keep the HugoMouseFix-backup folder.
+
+Only the tested gfxdirx.dll build is supported. If setup reports
+a different ddraw.dll, move that wrapper somewhere safe first.
+
+Offline setup, supported versions and help
+https://github.com/r0man1337/hugo-saves-christmas-mouse-fix

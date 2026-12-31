@@ -1,0 +1,9 @@
+/dist/
+/test-tmp/
+*.exe
+*.dll
+*.zip
+*.pdb
+*.ini
+*.bak
+.vs/
