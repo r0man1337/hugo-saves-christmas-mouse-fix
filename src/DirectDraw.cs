@@ -29,7 +29,7 @@ internal static class DirectDraw
             ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
             using (var client = new WebClient())
             {
-                client.Headers[HttpRequestHeader.UserAgent] = "HugoMouseFix/1.0";
+                client.Headers[HttpRequestHeader.UserAgent] = "HugoMouseFix/1.1";
                 try { zip = client.DownloadData(Url); }
                 catch (WebException ex)
                 {

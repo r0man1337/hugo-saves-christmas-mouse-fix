@@ -1,4 +1,4 @@
-HUGO SAVES CHRISTMAS   /   MOUSE & FULLSCREEN FIX   /   1.0
+HUGO SAVES CHRISTMAS   /   MOUSE & FULLSCREEN FIX   /   1.1.0
 ----------------------------------------------------------
 
 1. Close the game. Extract HugoMouseFix.exe into the folder that
@@ -9,11 +9,18 @@ HUGO SAVES CHRISTMAS   /   MOUSE & FULLSCREEN FIX   /   1.0
 
 3. Start run.exe directly. Skip startup.bat and DxWnd.
 
+Upgrading from 1.0.0? Replace HugoMouseFix.exe and choose 1.
+Keep your existing backup folder.
+
+To rotate a gift, left-click it on the conveyor and right-click
+while carrying it. Left-click again to place it.
+
 To undo, close the game and run HugoMouseFix.exe again.
 Type 2 and press Enter. Keep the HugoMouseFix-backup folder.
 
-Only the tested gfxdirx.dll build is supported. If setup reports
-a different ddraw.dll, move that wrapper somewhere safe first.
+Setup checks gfxdirx.dll and run.exe separately. It skips the gift
+rotation fix if run.exe is unknown. If setup reports a different
+ddraw.dll, move that wrapper somewhere safe first.
 
 Offline setup, supported versions and help
 https://github.com/r0man1337/hugo-saves-christmas-mouse-fix
